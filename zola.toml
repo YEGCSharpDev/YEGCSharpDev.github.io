@@ -4,6 +4,8 @@ base_url = "https://yegcsharpdev.github.io"
 # Whether to automatically compile all Sass files in the sass directory
 compile_sass = true
 
+build_search_index = true
+
 # The site title
 title = "YEGCSharpDev"
 
@@ -15,3 +17,6 @@ default_language = "en"
 minify_html = false
 
 generate_feeds = true
+
+[search]
+index_format = "elasticlunr_json"
