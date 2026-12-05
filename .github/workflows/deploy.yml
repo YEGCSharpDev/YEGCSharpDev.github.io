@@ -35,7 +35,7 @@ jobs:
         run: nix develop --command zola build
 
       - name: Build tinysearch index
-        uses: leonhfr/tinysearch-action@v2
+        uses: leonhfr/tinysearch-action@v1
         with:
           index: public/search_index.en.json
           out: public
